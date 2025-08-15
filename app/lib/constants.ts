@@ -1,3 +1,4 @@
+/* eslint-disable prettier/prettier */
 export const AVATARS = [
   {
     avatar_id: "Ann_Therapist_public",
